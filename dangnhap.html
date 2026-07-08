@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELYSIAN JEWELRY | Fine Jewelry & Gemstones</title>
+	<link href="css/dinhdang.css" type="text/css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="#">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+    <header class="header">
+
+        <a class="logo" href="index.html">
+          LAURA JEWELRY
+      </a>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="gioithieu.html">Giới Thiệu</a></li>
+                <li><a href="sanpham.html">Sản Phẩm</a></li>
+                <li><a href="giohang.html">Giỏ Hàng</a></li>
+                <li><a href="lienhe.html">Liên Hệ</a></li>
+                <li><a href="dangnhap.html" data-auth-link>Đăng Nhập</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- AUTH -->
+    <!-- ========================= -->
+
+    <section id="auth" class="auth-section">
+
+        <div class="container">
+
+            <div class="auth-card">
+
+                <div class="auth-side">
+                    <div class="auth-side-inner">
+                        <span class="eyebrow">LAURA JEWELRY</span>
+                        <div class="side-copy">
+
+                            <p>Chúng tôi rất vui được chào đón bạn! Đăng ký ngay để khám phá bộ sưu tập trang sức cao cấp, nhận ưu đãi thành viên và trải nghiệm dịch vụ chăm sóc khách hàng chuyên nghiệp.</p>
+                        </div>
+                        <div class="side-details">
+                            <p>Khám phá trang sức thiết kế tinh xảo, adapt với phong cách riêng của bạn.</p>
+                            <p>Hỗ trợ tư vấn nhanh chóng và giao hàng an toàn toàn quốc.</p>
+                        </div>
+                        <button type="button" class="side-action" data-panel="registerPanel">Bắt đầu ngay</button>
+                    </div>
+                </div>
+
+                <div class="auth-main">
+
+                    <div class="auth-header">
+                        <button type="button" class="auth-tab active" data-panel="loginPanel">Đăng Nhập</button>
+                        <button type="button" class="auth-tab" data-panel="registerPanel">Đăng Ký</button>
+                    </div>
+
+                    <div class="auth-panels">
+
+                        <div class="auth-panel active" id="loginPanel">
+                            <div class="form-box">
+                                <h2>Chào bạn thân quen</h2>
+                                <p class="panel-note">Đăng nhập để tiếp tục khám phá và quản lý giỏ hàng của bạn.</p>
+                                <form id="loginForm" class="auth-form">
+                                    <input id="loginEmail" type="email" placeholder="Email" required>
+                                    <input id="loginPassword" type="password" placeholder="Mật khẩu" required>
+                                    <button type="submit">
+                                        Đăng Nhập
+                                    </button>
+                                </form>
+                                <p class="forgot-row">
+                                    <button type="button" class="link-button" id="forgotPasswordBtn">Quên mật khẩu?</button>
+                                </p>
+                                <div class="reset-box" id="resetBox" hidden>
+                                    <p class="panel-note">Nhập email Gmail để nhận mã xác thực đổi mật khẩu. Mã này chỉ gửi tới tài khoản Gmail hợp lệ.</p>
+                                    <form id="resetRequestForm" class="auth-form">
+                                        <input id="resetEmail" type="email" placeholder="Email Gmail" required>
+                                        <button type="submit">Gửi mã xác thực</button>
+                                    </form>
+                                    <form id="resetConfirmForm" class="auth-form" hidden>
+                                        <input id="resetCode" type="text" placeholder="Mã xác thực" required>
+                                        <input id="newPassword" type="password" placeholder="Mật khẩu mới" required>
+                                        <button type="submit">Xác nhận mật khẩu mới</button>
+                                    </form>
+                                    <p class="reset-note">Sử dụng mã xác thực trong email Gmail để thiết lập lại mật khẩu an toàn.</p>
+                                    <button type="button" class="link-button cancel-link" id="cancelResetBtn">Hủy</button>
+                                </div>
+                                <p class="auth-message"></p>
+                            </div>
+                        </div>
+
+                        <div class="auth-panel" id="registerPanel">
+                            <div class="form-box">
+                                <h2>Đăng Ký</h2>
+                                <p class="panel-note">Chào bạn mới! Tạo tài khoản để nhận ưu đãi và trải nghiệm dễ dàng hơn.</p>
+                                <form id="registerForm" class="auth-form">
+                                    <input id="registerName" type="text" placeholder="Họ tên" required>
+                                    <input id="registerEmail" type="email" placeholder="Email" required>
+                                    <input id="registerPassword" type="password" placeholder="Mật khẩu" required>
+                                    <button type="submit">
+                                        Đăng Ký
+                                    </button>
+                                </form>
+                                <p class="auth-message"></p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <div class="footer-grid">
+
+                <div class="footer-column footer-brand">
+                    <div class="brand-logo">LAURA JEWELRY</div>
+                    <p>170E Phan Đăng Lưu, Phường Đức Nhân, TP. Hồ Chí Minh</p>
+                    <p>Điện thoại: 0865 781 116 • Fax: 0865 781 116</p>
+                    <p>Email: cskh@pnj.com.vn</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>VỀ LAURA JEWELRY</h4>
+                    <ul>
+                      <li><a href="gioithieu.html">Quan hệ cổ đông (IR)</a></li>
+                        <li><a href="#">Tuyển dụng</a></li>
+                        <li><a href="#">Xuất khẩu</a></li>
+                        <li><a href="#">Kinh doanh sỉ</a></li>
+                        <li><a href="#">Kiểm định kim cương</a></li>
+                        <li><a href="#">Quà tặng doanh nghiệp</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>DỊCH VỤ KHÁCH HÀNG</h4>
+                    <ul>
+                        <li><a href="#">Hướng dẫn đo size trang sức</a></li>
+                        <li><a href="#">Mua hàng trả góp</a></li>
+                        <li><a href="#">Hướng dẫn mua hàng và thanh toán</a></li>
+                        <li><a href="#">Hướng dẫn tra cứu giá</a></li>
+                        <li><a href="#">Cẩm nang sử dụng trang sức</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column footer-social">
+                    <h4>KẾT NỐI VỚI CHÚNG TÔI</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-btn">f</a>
+                        <a href="#" class="social-btn">i</a>
+                        <a href="#" class="social-btn">▶</a>
+                        <a href="mailto:cskh@pnj.com.vn" class="social-btn">✉</a>
+                    </div>
+                    <div class="zalo-box">
+                        <span>Quan tâm ZALO LAURA JEWELRY</span>
+                        <a href="#" class="zalo-btn">Quan tâm</a>
+                    </div>
+                    <h4>PHƯƠNG THỨC THANH TOÁN</h4>
+                    <div class="payment-icons">
+                        <span>VISA</span>
+                        <span>Mastercard</span>
+                        <span>JCB</span>
+                        <span>Internet Banking</span>
+                        <span>Trả góp 0%</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Công Ty Cổ Phần Vàng Bạc Đá Quý Phú Nhuận. Giấy chứng nhận đăng ký doanh nghiệp: 0300521758 do Sở Tài chính TP. Hồ Chí Minh cấp lần đầu ngày 02/01/2004.</p>
+                <p>Thiết kế bởi Hà Thị Mỹ An - Lớp CD25TKDH</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================= -->
+    <!-- CHATBOT -->
+    <!-- ========================= -->
+
+    <div id="chatbot">
+
+        <div id="chat-header">
+            Caties
+        </div>
+
+        <div id="chat-body">
+
+            <div class="bot-message">
+                Xin chào, tôi có thể hỗ trợ gì cho bạn?
+            </div>
+
+        </div>
+
+        <div class="chat-input">
+
+            <input id="chatInput" type="text" placeholder="Nhập tin nhắn...">
+
+            <button onclick="sendMessage()">
+                Gửi
+            </button>
+
+        </div>
+
+    </div>
+
+    <button id="chatToggle">
+        💬
+    </button>
+
+    <script src="script/taitrang.js"></script>
+
+</body>
+
+</html>
